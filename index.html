@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srivalli Seelam | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body id="top">
+
+<header>
+    <nav>
+        <div class="logo">Srivalli.</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME SECTION -->
+    <section id="home">
+        <h3 id="greeting">Hello!</h3>
+        <h1>Hi, I'm <span> Sai Srivalli Seelam</span></h1>
+        <p>A  Computer Science student at RGUKT,Nuzvid.
+            I am passionate about technology,coding,artificial intelligence.
+            My goal is to become a software developer.
+        </p>
+        <p>Passionate about technology, programming and innovation.</p>
+
+        <img src="C:\Users\Srivalli\Downloads\WhatsApp Image 2026-12-07 at 4.03.58 PM.jpeg"
+             alt="Profile photo of Srivalli Seelam"
+             width="180">
+
+        <br>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <div class="card">
+            <p>
+                Hello! I am Srivalli Seelam.
+                I am a Computer Science student interested in
+                Artificial intelligence, programming.
+                I enjoy learning new skills and building practical projects.
+            </p>
+
+            <h3>My Interests</h3>
+            <ul>
+                <li>Web Development</li>
+                <li>Artificial Intelligence</li>
+                <li>Programming</li>
+                <li>Problem Solving</li>
+            </ul>
+
+            <h3>My Learning Goals</h3>
+            <ol>
+                <li>Improve my programming skills.</li>
+                <li>Develop real-world projects.</li>
+                <li>Become a skilled software developer.</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+        <h2>My Education</h2>
+
+        <div class="card">
+            <table>
+                <caption>Educational Qualifications</caption>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>B.Tech CSE</td>
+                        <td>RGUKT NUZVID</td>
+                        <td>2025-2029</td>
+                    </tr>
+                    <tr>
+                        <td>Intermediate</td>
+                        <td>RGUKT NUZVID</td>
+                        <td>2023-2025</td>
+                    </tr>
+                    <tr>
+                        <td>SSC</td>
+                        <td>ZPGHS Chodavaram</td>
+                        <td>2022-2023</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">SQL</div>
+            <div class="skill">DBMS</div>
+            <div class="skill">DS</div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <img src="images/project1.jpg"
+                 alt="Screenshot of project one"
+                 width="200">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website created using HTML, CSS and JavaScript.</p>
+            <a href="#home">View Project</a>
+        </div>
+
+        <div class="project">
+            <img src="images/project2.jpg"
+                 alt="Screenshot of project two"
+                 width="200">
+            <h3>AI Bid Verification Platform</h3>
+            <p>A project concept for automated bid compliance verification.</p>
+            <a href="#projects">View Project</a>
+        </div>
+    </section>
+
+    <!-- CAMPUS MAP / IFRAME -->
+    <section id="location">
+        <h2>Explore a Map</h2>
+        <iframe
+            src="https://www.openstreetmap.org/export/embed.html"
+            title="Map embedded in my portfolio"
+            width="100%"
+            height="250">
+        </iframe>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm">
+            <label for="name">Sai Srivalli Seelam</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">n230864@rguktn.ac.in</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="msg">Your Message</label>
+            <textarea id="msg" name="msg"
+                      placeholder="Write your message"
+                      rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+            <p id="formMsg"></p>
+        </form>
+
+        <p>
+            Email:
+            <a href="mailto:n230864@rguktn.ac.in.com">Send Email</a>
+        </p>
+
+        <p>
+            <a href="https://github.com/srivalli-commits"
+               target="_blank" rel="noopener">GitHub</a>
+
+            <a href="https://linkedin.com"
+               target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> Srivalli Seelam. All Rights Reserved.</p>
+    <a href="#top">Back to Top</a>
+</footer>
+
+</body>
+</html>

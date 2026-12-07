@@ -289,3 +289,25 @@ footer a {
 .contact-info a:hover {
     text-decoration: underline;
 }
+/* Dark Mode */
+
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #222;
+    color: white;
+}
+
+body.dark-mode .card,
+body.dark-mode .project {
+    background-color: #333;
+    color: white;
+}
+
+body.dark-mode a {
+    color: #66ccff;
+}

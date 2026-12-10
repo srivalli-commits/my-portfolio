@@ -40,16 +40,29 @@ if (year) {
 }
 
 // =====================================
+// =====================================
 // 3. DARK AND LIGHT MODE
 // =====================================
 
 const themeButton = document.createElement("button");
 
-themeButton.textContent = "🌙 Dark Mode";
 themeButton.id = "themeToggle";
-themeButton.style.padding = "10px";
-themeButton.style.margin = "10px";
-themeButton.style.cursor = "pointer";
+
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+}
+
+function updateThemeButton() {
+    if (document.body.classList.contains("dark-mode")) {
+        themeButton.textContent = "☀️ Light Mode";
+    } else {
+        themeButton.textContent = "🌙 Dark Mode";
+    }
+}
+
+updateThemeButton();
 
 const nav = document.querySelector("nav");
 
@@ -58,15 +71,18 @@ if (nav) {
 }
 
 themeButton.addEventListener("click", function () {
+
     document.body.classList.toggle("dark-mode");
 
-    if (document.body.classList.contains("dark-mode")) {
-        themeButton.textContent = "☀️ Light Mode";
-    } else {
-        themeButton.textContent = "🌙 Dark Mode";
-    }
-});
+    const currentTheme =
+        document.body.classList.contains("dark-mode")
+            ? "dark"
+            : "light";
 
+    localStorage.setItem("theme", currentTheme);
+
+    updateThemeButton();
+});
 // =====================================
 // 4. DISPLAY SKILLS USING JAVASCRIPT
 // =====================================

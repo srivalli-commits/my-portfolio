@@ -311,3 +311,66 @@ body.dark-mode .project {
 body.dark-mode a {
     color: #66ccff;
 }
+// =====================================
+// 3. DARK AND LIGHT MODE
+// =====================================
+
+const themeButton = document.createElement("button");
+
+themeButton.id = "themeToggle";
+
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+}
+
+function updateThemeButton() {
+    if (document.body.classList.contains("dark-mode")) {
+        themeButton.textContent = "☀️ Light Mode";
+    } else {
+        themeButton.textContent = "🌙 Dark Mode";
+    }
+}
+
+updateThemeButton();
+
+const nav = document.querySelector("nav");
+
+if (nav) {
+    nav.appendChild(themeButton);
+}
+
+themeButton.addEventListener("click", function () {
+    document.body.classList.toggle("dark-mode");
+
+    const currentTheme = document.body.classList.contains("dark-mode")
+        ? "dark"
+        : "light";
+
+    localStorage.setItem("theme", currentTheme);
+
+    updateThemeButton();
+});
+
+/* CARDS */
+.skill,
+.project {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+/* INPUT FIELDS */
+input,
+textarea {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--card-color);
+    color: var(--text-color);
+}

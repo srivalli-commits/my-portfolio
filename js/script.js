@@ -1,4 +1,18 @@
 // =====================================
+// 0. WELCOME ALERT
+// =====================================
+
+window.addEventListener("load", function () {
+    alert("Welcome to my portfolio!");
+});
+
+
+
+
+
+
+
+// =====================================
 // 1. DYNAMIC GREETING
 // =====================================
 
@@ -37,7 +51,11 @@ themeButton.style.padding = "10px";
 themeButton.style.margin = "10px";
 themeButton.style.cursor = "pointer";
 
-document.querySelector("nav").appendChild(themeButton);
+const nav = document.querySelector("nav");
+
+if (nav) {
+    nav.appendChild(themeButton);
+}
 
 themeButton.addEventListener("click", function () {
     document.body.classList.toggle("dark-mode");
@@ -151,16 +169,27 @@ topButton.addEventListener("click", function () {
 // 7. PROJECT LINK CONFIRMATION
 // =====================================
 
+// =====================================
+// 7. PROJECT LINK CONFIRMATION
+// =====================================
+
 const projectLinks = document.querySelectorAll(".project a");
 
 projectLinks.forEach(function (link) {
     link.addEventListener("click", function (event) {
-        if (link.getAttribute("href").startsWith("#")) {
-            event.preventDefault();
 
-            alert("Thank you for exploring my project!");
+        const href = link.getAttribute("href");
+
+        // Check whether the link is external
+        if (href && !href.startsWith("#")) {
+
+            const confirmation = confirm(
+                "Are you sure you want to visit this project?"
+            );
+
+            if (!confirmation) {
+                event.preventDefault();
+            }
         }
     });
 });
-
-console.log("Portfolio JavaScript loaded successfully!");
